@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>DnDeP</title>
+    <link>http://localhost:1313/posts/</link>
+    <description>Recent content on DnDeP</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en-us</language>
+    <lastBuildDate>Mon, 19 Jan 2026 21:29:14 -0300</lastBuildDate>
+    <atom:link href="http://localhost:1313/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Landtmann</title>
+      <link>http://localhost:1313/posts/landtmann/</link>
+      <pubDate>Mon, 19 Jan 2026 21:29:14 -0300</pubDate>
+      <guid>http://localhost:1313/posts/landtmann/</guid>
+      <description>&lt;h1 id=&#34;landtmann&#34;&gt;Landtmann&lt;/h1&gt;
+&lt;ul&gt;
+&lt;li&gt;Info 1&lt;/li&gt;
+&lt;li&gt;Info 2&lt;/li&gt;
+&lt;li&gt;Info 3&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;a&lt;/p&gt;</description>
+      <content:encoded><![CDATA[<h1 id="landtmann">Landtmann</h1>
+<ul>
+<li>Info 1</li>
+<li>Info 2</li>
+<li>Info 3</li>
+</ul>
+<p>a</p>
+]]></content:encoded>
+    </item>
+  </channel>
+</rss>
