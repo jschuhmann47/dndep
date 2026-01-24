@@ -1,0 +1,9 @@
++++
+date = '2026-01-24T15:01:46-03:00'
+draft = true
+title = 'Mundo'
++++
+
+## Mapa
+
+![Mapa del mundo](/images/world.png)

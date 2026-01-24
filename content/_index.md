@@ -4,4 +4,8 @@ draft = false
 title = 'Home'
 +++
 
-# Hello
+# Bienvenido aventurero
+
+Este sitio será la bitácora de sus aventuras de DnD por los distintos reinos.
+
+Para ver todas las entradas, ver el botón de Posts arriba de todo. Estas entradas están ordenadas por fecha de creación, pero se irán actualizando.

@@ -4,10 +4,27 @@ draft = false
 title = 'Landtmann'
 +++
 
-# Landtmann
+## Lugares
 
-- Info 1
-- Info 2
-- Info 3
+### Lautach
+Capital del imperio. Donde ganaron el sorteo y partieron en su gran aventura.
 
-a
+### Loshut
+Pueblo donde el sacerdote Khen fue asesinado, descubrieron a los Vanishers.
+
+### Fischlin
+Pueblo donde se encontraron al fantasma en el río, ilustraciones de un castillo.
+
+### Bischal
+La capital del arte. Donde estuvieron en el Bunker.
+
+## Personajes destacados
+- Sybla Landtmann: la princesa de Landtmann.
+- Luvia Edelfelt: la hija de los Edelfelt que cursó con Serafin.
+- Jax: un ser misterioso...
+- Hymax: el amigo de Hans que tiene su vinoteca y les dió un vale con Jax.
+- Khen: el sacerdote asesinado que estaba investigando cosas...
+- Los Vanishers: una gran banda criminal que trabaja en las sombras.
+- Anna de Tivola: alquimista elfa.
+- Lorian (creo): tabaxi peletero.
+
