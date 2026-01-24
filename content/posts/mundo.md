@@ -6,4 +6,4 @@ title = 'Mundo'
 
 ## Mapa
 
-![Mapa del mundo](/images/world.png)
+![Mapa del mundo](../images/world.png)
