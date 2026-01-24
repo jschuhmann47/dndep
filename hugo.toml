@@ -54,3 +54,11 @@ pagerSize = 16
 section = ["html"]
 taxonomy = ["html"]
 term = ["html"]
+
+[module]
+  [[module.mounts]]
+    source = 'assets'
+    target = 'assets'
+  [[module.mounts]]
+    source = 'static'
+    target = 'assets'
