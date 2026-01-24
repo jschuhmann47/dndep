@@ -28,6 +28,17 @@
 ]]></content:encoded>
     </item>
     <item>
+      <title>Mundo</title>
+      <link>https://example.org/posts/mundo/</link>
+      <pubDate>Sat, 24 Jan 2026 15:01:46 -0300</pubDate>
+      <guid>https://example.org/posts/mundo/</guid>
+      <description>&lt;h2 id=&#34;mapa&#34;&gt;Mapa&lt;/h2&gt;
+&lt;p&gt;&lt;img src=&#34;https://example.org/images/world.png&#34; alt=&#34;Mapa del mundo&#34;&gt;&lt;/p&gt;</description>
+      <content:encoded><![CDATA[<h2 id="mapa">Mapa</h2>
+<p><img src="/images/world.png" alt="Mapa del mundo"></p>
+]]></content:encoded>
+    </item>
+    <item>
       <title>Landtmann</title>
       <link>https://example.org/posts/landtmann/</link>
       <pubDate>Mon, 19 Jan 2026 21:29:14 -0300</pubDate>
