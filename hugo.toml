@@ -30,6 +30,7 @@ style = "catppuccin-mocha"
 title = "DnDeP"
 description = "DnD + PdeP"
 favicon = "images/favicon.png"
+email = ''
 dateFormat = "2006-01-02"
 hideMadeWithLine = false
 hideRSSLink = false

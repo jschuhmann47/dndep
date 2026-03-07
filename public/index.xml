@@ -2,56 +2,56 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>DnDeP</title>
-    <link>https://example.org/</link>
+    <link>http://localhost:1313/dndep/</link>
     <description>Recent content on DnDeP</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
     <lastBuildDate>Mon, 19 Jan 2026 21:54:24 -0300</lastBuildDate>
-    <atom:link href="https://example.org/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="http://localhost:1313/dndep/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Dioses</title>
-      <link>https://example.org/posts/dioses/</link>
+      <link>http://localhost:1313/dndep/posts/dioses/</link>
       <pubDate>Sat, 24 Jan 2026 15:08:14 -0300</pubDate>
-      <guid>https://example.org/posts/dioses/</guid>
+      <guid>http://localhost:1313/dndep/posts/dioses/</guid>
       <description>&lt;h2 id=&#34;quill&#34;&gt;Quill&lt;/h2&gt;
-&lt;p&gt;Dios de Landtmann. Símbolos dorados y del sol, representa la guerra y la fuerza&lt;/p&gt;
+&lt;p&gt;Dios de Landtmann. Símbolos dorados y del sol, representa la guerra y la fuerza.&lt;/p&gt;
 &lt;h2 id=&#34;scathach&#34;&gt;Scathach&lt;/h2&gt;
-&lt;p&gt;Diosa de Elmineia, simbolizada con una lanza.&lt;/p&gt;
+&lt;p&gt;Diosa de Elmineia, simbolizada con una lanza y con las sombras.&lt;/p&gt;
 &lt;h2 id=&#34;bulan&#34;&gt;Bulan&lt;/h2&gt;
-&lt;p&gt;Dios del comercio de Azulidia. Señor barbudo con gran barriga.&lt;/p&gt;</description>
+&lt;p&gt;Dios del comercio de Azulidia. Señor barbudo con gran barriga. &lt;em&gt;&amp;ldquo;Todo es negociable&amp;rdquo;&lt;/em&gt;.&lt;/p&gt;</description>
       <content:encoded><![CDATA[<h2 id="quill">Quill</h2>
-<p>Dios de Landtmann. Símbolos dorados y del sol, representa la guerra y la fuerza</p>
+<p>Dios de Landtmann. Símbolos dorados y del sol, representa la guerra y la fuerza.</p>
 <h2 id="scathach">Scathach</h2>
-<p>Diosa de Elmineia, simbolizada con una lanza.</p>
+<p>Diosa de Elmineia, simbolizada con una lanza y con las sombras.</p>
 <h2 id="bulan">Bulan</h2>
-<p>Dios del comercio de Azulidia. Señor barbudo con gran barriga.</p>
+<p>Dios del comercio de Azulidia. Señor barbudo con gran barriga. <em>&ldquo;Todo es negociable&rdquo;</em>.</p>
 ]]></content:encoded>
     </item>
     <item>
       <title>Mundo</title>
-      <link>https://example.org/posts/mundo/</link>
+      <link>http://localhost:1313/dndep/posts/mundo/</link>
       <pubDate>Sat, 24 Jan 2026 15:01:46 -0300</pubDate>
-      <guid>https://example.org/posts/mundo/</guid>
+      <guid>http://localhost:1313/dndep/posts/mundo/</guid>
       <description>&lt;h2 id=&#34;mapa&#34;&gt;Mapa&lt;/h2&gt;
-&lt;p&gt;&lt;img src=&#34;https://example.org/images/world.png&#34; alt=&#34;Mapa del mundo&#34;&gt;&lt;/p&gt;</description>
+&lt;p&gt;&lt;img src=&#34;http://localhost:1313/dndep/images/world.png&#34; alt=&#34;Mapa del mundo&#34;&gt;&lt;/p&gt;</description>
       <content:encoded><![CDATA[<h2 id="mapa">Mapa</h2>
-<p><img src="/images/world.png" alt="Mapa del mundo"></p>
+<p><img src="/dndep/images/world.png" alt="Mapa del mundo"></p>
 ]]></content:encoded>
     </item>
     <item>
       <title>Landtmann</title>
-      <link>https://example.org/posts/landtmann/</link>
+      <link>http://localhost:1313/dndep/posts/landtmann/</link>
       <pubDate>Mon, 19 Jan 2026 21:29:14 -0300</pubDate>
-      <guid>https://example.org/posts/landtmann/</guid>
+      <guid>http://localhost:1313/dndep/posts/landtmann/</guid>
       <description>&lt;h2 id=&#34;lugares&#34;&gt;Lugares&lt;/h2&gt;
 &lt;h3 id=&#34;lautach&#34;&gt;Lautach&lt;/h3&gt;
 &lt;p&gt;Capital del imperio. Donde ganaron el sorteo y partieron en su gran aventura.&lt;/p&gt;
 &lt;h3 id=&#34;loshut&#34;&gt;Loshut&lt;/h3&gt;
 &lt;p&gt;Pueblo donde el sacerdote Khen fue asesinado, descubrieron a los Vanishers.&lt;/p&gt;
 &lt;h3 id=&#34;fischlin&#34;&gt;Fischlin&lt;/h3&gt;
-&lt;p&gt;Pueblo donde se encontraron al fantasma en el río, ilustraciones de un castillo.&lt;/p&gt;
+&lt;p&gt;Pueblo donde se encontraron a un fantasma en el río, ilustraciones de un castillo misterioso.&lt;/p&gt;
 &lt;h3 id=&#34;bischal&#34;&gt;Bischal&lt;/h3&gt;
-&lt;p&gt;La capital del arte. Donde estuvieron en el Bunker.&lt;/p&gt;
+&lt;p&gt;La capital del arte. Donde estuvieron en el búnker y presenciaron la circumenta.&lt;/p&gt;
 &lt;h2 id=&#34;personajes-destacados&#34;&gt;Personajes destacados&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;Sybla Landtmann: la princesa de Landtmann.&lt;/li&gt;
@@ -61,7 +61,7 @@
 &lt;li&gt;Khen: el sacerdote asesinado que estaba investigando cosas&amp;hellip;&lt;/li&gt;
 &lt;li&gt;Los Vanishers: una gran banda criminal que trabaja en las sombras.&lt;/li&gt;
 &lt;li&gt;Anna de Tivola: alquimista elfa.&lt;/li&gt;
-&lt;li&gt;Lorian (creo): tabaxi peletero.&lt;/li&gt;
+&lt;li&gt;Lorian: tabaxi peletero.&lt;/li&gt;
 &lt;/ul&gt;</description>
       <content:encoded><![CDATA[<h2 id="lugares">Lugares</h2>
 <h3 id="lautach">Lautach</h3>
@@ -69,9 +69,9 @@
 <h3 id="loshut">Loshut</h3>
 <p>Pueblo donde el sacerdote Khen fue asesinado, descubrieron a los Vanishers.</p>
 <h3 id="fischlin">Fischlin</h3>
-<p>Pueblo donde se encontraron al fantasma en el río, ilustraciones de un castillo.</p>
+<p>Pueblo donde se encontraron a un fantasma en el río, ilustraciones de un castillo misterioso.</p>
 <h3 id="bischal">Bischal</h3>
-<p>La capital del arte. Donde estuvieron en el Bunker.</p>
+<p>La capital del arte. Donde estuvieron en el búnker y presenciaron la circumenta.</p>
 <h2 id="personajes-destacados">Personajes destacados</h2>
 <ul>
 <li>Sybla Landtmann: la princesa de Landtmann.</li>
@@ -81,7 +81,7 @@
 <li>Khen: el sacerdote asesinado que estaba investigando cosas&hellip;</li>
 <li>Los Vanishers: una gran banda criminal que trabaja en las sombras.</li>
 <li>Anna de Tivola: alquimista elfa.</li>
-<li>Lorian (creo): tabaxi peletero.</li>
+<li>Lorian: tabaxi peletero.</li>
 </ul>
 ]]></content:encoded>
     </item>

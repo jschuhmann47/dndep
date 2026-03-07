@@ -4,7 +4,7 @@ draft = false
 title = 'Home'
 +++
 
-# Bienvenido aventurero
+# Bienvenido aventurero...
 
 Este sitio será la bitácora de sus aventuras de DnD por los distintos reinos.
 

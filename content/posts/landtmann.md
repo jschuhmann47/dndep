@@ -13,10 +13,10 @@ Capital del imperio. Donde ganaron el sorteo y partieron en su gran aventura.
 Pueblo donde el sacerdote Khen fue asesinado, descubrieron a los Vanishers.
 
 ### Fischlin
-Pueblo donde se encontraron al fantasma en el río, ilustraciones de un castillo.
+Pueblo donde se encontraron a un fantasma en el río, ilustraciones de un castillo misterioso.
 
 ### Bischal
-La capital del arte. Donde estuvieron en el Bunker.
+La capital del arte. Donde estuvieron en el búnker y presenciaron la circumenta.
 
 ## Personajes destacados
 - Sybla Landtmann: la princesa de Landtmann.
@@ -26,5 +26,5 @@ La capital del arte. Donde estuvieron en el Bunker.
 - Khen: el sacerdote asesinado que estaba investigando cosas...
 - Los Vanishers: una gran banda criminal que trabaja en las sombras.
 - Anna de Tivola: alquimista elfa.
-- Lorian (creo): tabaxi peletero.
+- Lorian: tabaxi peletero.
 
