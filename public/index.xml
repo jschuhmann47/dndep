@@ -9,6 +9,17 @@
     <lastBuildDate>Mon, 19 Jan 2026 21:54:24 -0300</lastBuildDate>
     <atom:link href="http://localhost:1313/dndep/index.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Musica</title>
+      <link>http://localhost:1313/dndep/posts/musica/</link>
+      <pubDate>Sat, 07 Mar 2026 18:30:34 -0300</pubDate>
+      <guid>http://localhost:1313/dndep/posts/musica/</guid>
+      <description>&lt;h1 id=&#34;música&#34;&gt;Música&lt;/h1&gt;
+&lt;p&gt;La música usada en la campaña la podrás encontrar en este &lt;a href=&#34;https://www.youtube.com/playlist?list=PLXSQn9CA1N0jimNlmyUY4xJQg-ET6y1Jh&#34;&gt;link&lt;/a&gt;.&lt;/p&gt;</description>
+      <content:encoded><![CDATA[<h1 id="música">Música</h1>
+<p>La música usada en la campaña la podrás encontrar en este <a href="https://www.youtube.com/playlist?list=PLXSQn9CA1N0jimNlmyUY4xJQg-ET6y1Jh">link</a>.</p>
+]]></content:encoded>
+    </item>
+    <item>
       <title>Dioses</title>
       <link>http://localhost:1313/dndep/posts/dioses/</link>
       <pubDate>Sat, 24 Jan 2026 15:08:14 -0300</pubDate>
